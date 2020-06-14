@@ -33,7 +33,7 @@ The resulting library (`libosapi.so`) is placed in the Release directory.
 # API documentation
 The API documentation is still under development and will be placed under the project **docs** folder.
 
-As a starting point consider reading the document [OSAPI Overview](https://github.com/jmpcosta/osapi/blob/master/docs/OSAPI%20Overview.pdf). This document provides the design concepts, wrapper strategies and client usage examples.
+As a starting point consider reading the document [OSAPI Overview](https://github.com/open-systems-api/osapi/blob/master/docs/OSAPI%20Overview.pdf). This document provides the design concepts, wrapper strategies and client usage examples.
 
 The detailed description for the project is [here](https://jmpcosta.github.io/osapi).
 
