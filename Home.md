@@ -35,7 +35,7 @@ The API documentation is still under development and will be placed under the pr
 
 As a starting point consider reading the document [OSAPI Overview](https://github.com/os-api/osapi/blob/master/docs/OSAPI_Overview.pdf). This document provides the design concepts, wrapper strategies and client usage examples.
 
-The detailed description for the project is [here](https://jmpcosta.github.io/osapi).
+The detailed description for the project is [here](https://os-api.github.io/osapi).
 
 # Supported baselines
 While the API could in theory support any baseline, that is, any combination of OS types, OS versions, system libraries and C standards, it wouldn't be feasible to do so. In order to have a stable base, the following list is the library baseline:
