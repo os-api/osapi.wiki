@@ -1,8 +1,8 @@
 # What is the project?
-Open System API  is an Open Source project that provides a wrapper API to access system services.
+Open System API is an Open Source project that provides an API to access system services.
 
 # What is it for?
-The API is intended to give C developers the ability to create multi-platform programs easily by supplying them with an abstraction layer on top of each OS system functions.
+The API is intended to give developers the ability to create multi-platform programs by supplying them with an abstraction layer on top of each OS system functions. It provides access to system services for any programming language that can call a C library.
 
 # Current status
 The project concept is completed and is now in the implementation phase.
